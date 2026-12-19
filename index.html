@@ -3,12 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mission Loop has moved</title>
-<link rel="canonical" href="https://wr-max52.github.io/mission-loop/">
-<meta http-equiv="refresh" content="0; url=/mission-loop/">
-<script>location.replace("/mission-loop/" + location.search + location.hash);</script>
+<title>wr-max52 · projects</title>
+<meta name="description" content="Projects and games by wr-max52.">
+<script>
+// Old Mission Loop tag links (/?tag=...) still go to the article list.
+if (/[?&]tag=/.test(location.search)) location.replace("/mission-loop/" + location.search + location.hash);
+</script>
+<style>
+  :root {
+    --bg: #f7f7f5; --card: #ffffff; --text: #1f2937; --muted: #6b7280; --rule: #e5e7eb;
+    --accent: #7c3aed; --shadow: 0 1px 2px rgba(0,0,0,.05), 0 4px 14px rgba(0,0,0,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --card: #161b22; --text: #e6edf3; --muted: #8b949e; --rule: #30363d;
+            --accent: #a78bfa; --shadow: 0 1px 2px rgba(0,0,0,.4); }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 64rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  header h1 { margin: 0; font-size: 1.75rem; }
+  header p { margin: .25rem 0 0; color: var(--muted); }
+  h2 { margin: 2.5rem 0 .75rem; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase;
+       color: var(--muted); }
+  .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+  .card { display: flex; flex-direction: column; gap: .4rem; padding: 1.1rem 1.2rem; border-radius: 14px;
+          background: var(--card); border: 1px solid var(--rule); box-shadow: var(--shadow);
+          color: inherit; text-decoration: none; transition: transform .12s, border-color .12s; }
+  .card:hover, .card:focus-visible { transform: translateY(-2px); border-color: var(--accent); outline: none; }
+  .card h3 { margin: 0; font-size: 1.1rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  .card .go { margin-top: auto; padding-top: .5rem; color: var(--accent); font-weight: 600; font-size: .9rem; }
+  .featured { padding: 1.6rem 1.6rem; border-width: 2px; border-color: var(--accent); }
+  .featured h3 { font-size: 1.5rem; }
+</style>
 </head>
 <body>
-<p>Mission Loop's articles now live at <a href="/mission-loop/">wr-max52.github.io/mission-loop</a>.</p>
+<main>
+  <header>
+    <h1>wr-max52</h1>
+    <p>Things I've built, in one place.</p>
+  </header>
+
+  <a class="card featured" href="/brag-board/">
+    <h3>Brag board</h3>
+    <p>The modern resume: what I've built and shipped, for clients and for myself.</p>
+    <span class="go">Open the brag board →</span>
+  </a>
+
+  <h2>Builds</h2>
+  <div class="grid">
+    <a class="card" href="https://github.com/milo89-gpt/milo-assistant">
+      <h3>Milo</h3>
+      <p>A voice-driven personal AI assistant that runs locally.</p>
+      <span class="go">See the code →</span>
+    </a>
+    <a class="card" href="/mission-loop/">
+      <h3>Mission Loop</h3>
+      <p>Local AI agents that research, write and publish sourced articles.</p>
+      <span class="go">Read the articles →</span>
+    </a>
+  </div>
+
+  <h2>Games</h2>
+  <div class="grid">
+    <a class="card" href="/little-500-sim/">
+      <h3>Little 500 Sim</h3>
+      <p>Ride the Little 500 bike race on your phone: drafting, wind, exchanges.</p>
+      <span class="go">Play →</span>
+    </a>
+    <a class="card" href="/laser-bike-race/">
+      <h3>Laser Bike Race</h3>
+      <p>Neon light-bike racing on a halfpipe. Dodge the laser walls.</p>
+      <span class="go">Play →</span>
+    </a>
+    <a class="card" href="/roll-drop-go/">
+      <h3>Tile Drop</h3>
+      <p>A casino-style dice and peg-board game.</p>
+      <span class="go">Play →</span>
+    </a>
+    <a class="card" href="/rug-pull/">
+      <h3>Rug Pull</h3>
+      <p>Blow Street '87: ride the multiplier and sell before the market crashes.</p>
+      <span class="go">Play →</span>
+    </a>
+    <a class="card" href="/open-platformer/">
+      <h3>Wasteland Runner</h3>
+      <p>Run, jump and shoot your way across the wasteland.</p>
+      <span class="go">Play →</span>
+    </a>
+  </div>
+</main>
 </body>
 </html>
